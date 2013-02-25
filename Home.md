@@ -10,5 +10,6 @@
 * 邮箱地址：pycad@pycad.net
 * 登陆地址：https://mail.pycad.net/
 
-### 局域网管理
+### 局域网
+* [局域网首页](https://corp.pycad.net/)
 * [局域网上网权限管理](https://bitbucket.org/pycad/corp/wiki/ACL)
