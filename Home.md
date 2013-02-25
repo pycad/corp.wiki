@@ -4,7 +4,7 @@
 * http://www.pycad.com/
 
 ### 员工个人邮箱
-* https://mail.google.com/a/pycad.com
+* http://mail.pycad.com/
 
 ### 公共邮箱
 * 邮箱地址：pycad@pycad.net
