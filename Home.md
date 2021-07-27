@@ -8,7 +8,7 @@
 
 ### 公共邮箱
 * 邮箱地址：pycad@pycad.net
-* 登陆地址：https://mail.pycad.net/
+* 登陆地址：https://corp.pycad.net/mail/
 
 ### 局域网
 * [局域网首页](https://corp.pycad.net/)
